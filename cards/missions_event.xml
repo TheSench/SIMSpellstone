@@ -20290,4 +20290,45 @@
       <!-- Golden Rise Adventurers -->
     </deck>
   </mission>
+  <!-- Event 149: ComDev Dragon - The Void Plane -->
+  <mission>
+    <id>10149</id>
+    <name>The Void Plane</name>
+    <energy>60</energy>
+    <desc>Tip: Invest Purple Fire Souls in Reborn Relics to power up your cards.</desc>
+    <commander id="422" />
+    <!-- Ancient Dragon -->
+    <deck>
+      <card id="4003" />
+      <!-- Lev, Celebrated Hero -->
+      <card id="4118" />
+      <!-- Latest Champion -->
+      <card id="2036" />
+      <!-- Narix, Dragon Whelp -->
+      <card id="4105" />
+      <!-- Frostbite, Winter's End -->
+      <card id="7282" />
+      <!-- Egg Keeper -->
+      <card id="7217" />
+      <!-- Amrita, Drake Healer -->
+      <card id="7190" />
+      <!-- Drix and Acidfire -->
+      <card id="6269" />
+      <!-- Drogoblin Warrior -->
+      <card id="6098" />
+      <!-- Sheltering Wing -->
+      <card id="2065" />
+      <!-- Pinpin, Dragon Handler -->
+      <card id="2006" />
+      <!-- Zhulong -->
+      <card id="2033" />
+      <!-- Arcblaze Dragon -->
+      <card id="1640" />
+      <!-- Life Dragon -->
+      <card id="1340" />
+      <!-- Blazekin Dragon -->
+      <card id="1040" />
+      <!-- Storm Dragon -->
+    </deck>
+  </mission>
 </root>

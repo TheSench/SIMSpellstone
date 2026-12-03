@@ -12578,6 +12578,90 @@
   <!-- = START (9000-) Consolidated Classic Nodes = -->
   <!-- ============================================ -->
   <campaign>
+    <id>9111</id>
+    <name>Pharos Temple</name>
+    <campaign_req id="24" level="1" />
+    <location_id>11</location_id>
+    <x>200</x>
+    <y>450</y>
+    <combatBG>CombatBGVoid</combatBG>
+    <missions>
+      <mission_id>5654</mission_id>
+      <mission_id>5655</mission_id>
+      <mission_id>5656</mission_id>
+      <mission_id>5657</mission_id>
+      <mission_id>5658</mission_id>
+      <mission_id>5659</mission_id>
+      <mission_id>5660</mission_id>
+      <mission_id>5661</mission_id>
+      <mission_id>5662</mission_id>
+      <mission_id>5663</mission_id>
+      <mission_id>5664</mission_id>
+      <mission_id>5665</mission_id>
+      <mission_id>5666</mission_id>
+      <mission_id>5667</mission_id>
+      <mission_id>5668</mission_id>
+      <mission_id>5669</mission_id>
+      <mission_id>5670</mission_id>
+      <mission_id>5671</mission_id>
+      <mission_id>5672</mission_id>
+      <mission_id>5673</mission_id>
+      <mission_id>5674</mission_id>
+      <mission_id>5675</mission_id>
+      <mission_id>5676</mission_id>
+      <mission_id>5677</mission_id>
+      <mission_id>5678</mission_id>
+      <mission_id>5679</mission_id>
+      <mission_id>5680</mission_id>
+      <mission_id>5681</mission_id>
+      <mission_id>5682</mission_id>
+      <mission_id>5683</mission_id>
+      <mission_id>5688</mission_id>
+      <mission_id>5689</mission_id>
+      <mission_id>5690</mission_id>
+      <mission_id>5691</mission_id>
+      <mission_id>5692</mission_id>
+      <mission_id>5693</mission_id>
+      <mission_id>5694</mission_id>
+      <mission_id>5695</mission_id>
+      <mission_id>5696</mission_id>
+      <mission_id>5697</mission_id>
+      <mission_id>5698</mission_id>
+      <mission_id>5699</mission_id>
+      <mission_id>5700</mission_id>
+      <mission_id>5701</mission_id>
+      <mission_id>5702</mission_id>
+      <mission_id>5703</mission_id>
+      <mission_id>5704</mission_id>
+      <mission_id>5705</mission_id>
+      <mission_id>5706</mission_id>
+      <mission_id>5707</mission_id>
+      <mission_id>5708</mission_id>
+      <mission_id>5709</mission_id>
+      <mission_id>5710</mission_id>
+      <mission_id>5711</mission_id>
+      <mission_id>5712</mission_id>
+    </missions>
+    <rewards>
+      <item level="1" id="1011" number="100" />
+      <!-- Gold -->
+      <item level="2" id="552" number="2" />
+      <!-- Tribe 1 Epic Packs -->
+      <item level="3" id="544" number="2" />
+      <!-- Tribe 2 Epic Packs -->
+      <card level="4" id="2106" />
+      <!-- Map Legendary -->
+      <card level="5" id="2106" />
+      <!-- Map Legendary -->
+      <card level="6" id="12106" />
+      <!-- Dual Map Legendary -->
+      <item level="7" id="2508" number="1" />
+      <!-- Deck Slot -->
+    </rewards>
+    <find_item id="3059" drop_per_energy="0.5" />
+    <find_item id="2527" drop_per_energy="0.01" />
+  </campaign>
+  <campaign>
     <id>9112</id>
     <name>Fireshard Mine</name>
     <campaign_req id="24" level="1" />
@@ -14050,6 +14134,423 @@
     <find_item id="3128" drop_per_energy="0.5" />
     <find_item id="2527" drop_per_energy="0.01" />
   </campaign>
+  <!-- =========================================== -->
+  <!-- = START (9300-) Consolidated ComDev Nodes = -->
+  <!-- =========================================== -->
+  <!-- Events 105, 106, 107 -->
+  <campaign>
+    <id>9301</id>
+    <name>Parts I, II, III</name>
+    <campaign_req id="36" level="1" />
+    <battleground_id>2123</battleground_id>
+    <location_id>36</location_id>
+    <x>100</x>
+    <y>600</y>
+    <combatBG>CombatBGRedFeatherValley</combatBG>
+    <missions>
+      <mission_id>7116</mission_id>
+      <mission_id>7117</mission_id>
+      <mission_id>7118</mission_id>
+      <mission_id>7119</mission_id>
+      <mission_id>7120</mission_id>
+      <mission_id>7121</mission_id>
+      <mission_id>7122</mission_id>
+      <mission_id>7123</mission_id>
+      <mission_id>7124</mission_id>
+      <mission_id>7125</mission_id>
+      <mission_id>7126</mission_id>
+      <mission_id>7127</mission_id>
+      <mission_id>7134</mission_id>
+      <mission_id>7135</mission_id>
+      <mission_id>7136</mission_id>
+      <mission_id>7137</mission_id>
+      <mission_id>7138</mission_id>
+      <mission_id>7139</mission_id>
+      <mission_id>7140</mission_id>
+      <mission_id>7141</mission_id>
+      <mission_id>7142</mission_id>
+      <mission_id>7143</mission_id>
+      <mission_id>7144</mission_id>
+      <mission_id>7145</mission_id>
+      <mission_id>7146</mission_id>
+      <mission_id>7147</mission_id>
+      <mission_id>7148</mission_id>
+      <mission_id>7149</mission_id>
+      <mission_id>7150</mission_id>
+      <mission_id>7151</mission_id>
+      <mission_id>7152</mission_id>
+      <mission_id>7153</mission_id>
+      <mission_id>7154</mission_id>
+      <mission_id>7155</mission_id>
+      <mission_id>7156</mission_id>
+      <mission_id>7157</mission_id>
+    </missions>
+    <rewards>
+      <card level="1" id="20513" />
+      <!-- Arcane Motherlode -->
+      <card level="2" id="22256" />
+      <!-- Circuit Re-Activator  -->
+      <card level="3" id="22100" />
+      <!-- Kheptronos the Shatterer -->
+      <card level="4" id="22007" />
+      <!-- Platinum Champion -->
+      <item level="5" id="28260" number="1000" />
+      <!-- Insect Super Flask -->
+      <item level="6" id="28180" number="1000" />
+      <!-- Elemental Super Flask -->
+      <item level="7" id="2531" number="1" />
+      <!-- Inventory Expansion -->
+    </rewards>
+    <find_item id="3131" drop_per_energy="0.5" />
+    <find_item id="2527" drop_per_energy="0.01" />
+  </campaign>
+  <!-- Events 108, 109, 110 -->
+  <campaign>
+    <id>9302</id>
+    <name>Parts IV, VI, VI</name>
+    <campaign_req id="36" level="1" />
+    <battleground_id>2123</battleground_id>
+    <location_id>36</location_id>
+    <x>250</x>
+    <y>500</y>
+    <combatBG>CombatBGRedFeatherValley</combatBG>
+    <missions>
+      <mission_id>7158</mission_id>
+      <mission_id>7159</mission_id>
+      <mission_id>7160</mission_id>
+      <mission_id>7161</mission_id>
+      <mission_id>7162</mission_id>
+      <mission_id>7163</mission_id>
+      <mission_id>7164</mission_id>
+      <mission_id>7165</mission_id>
+      <mission_id>7166</mission_id>
+      <mission_id>7167</mission_id>
+      <mission_id>7168</mission_id>
+      <mission_id>7169</mission_id>
+      <mission_id>7170</mission_id>
+      <mission_id>7171</mission_id>
+      <mission_id>7172</mission_id>
+      <mission_id>7173</mission_id>
+      <mission_id>7174</mission_id>
+      <mission_id>7175</mission_id>
+      <mission_id>7176</mission_id>
+      <mission_id>7177</mission_id>
+      <mission_id>7178</mission_id>
+      <mission_id>7179</mission_id>
+      <mission_id>7180</mission_id>
+      <mission_id>7181</mission_id>
+      <mission_id>7182</mission_id>
+      <mission_id>7183</mission_id>
+      <mission_id>7184</mission_id>
+      <mission_id>7185</mission_id>
+      <mission_id>7186</mission_id>
+      <mission_id>7187</mission_id>
+      <mission_id>7188</mission_id>
+      <mission_id>7189</mission_id>
+      <mission_id>7190</mission_id>
+      <mission_id>7191</mission_id>
+      <mission_id>7192</mission_id>
+      <mission_id>7193</mission_id>
+    </missions>
+    <rewards>
+      <card level="1" id="22026" />
+      <!-- Lazarus, Betrayer -->
+      <card level="2" id="22257" />
+      <!-- Pyra, Angel on Fire -->
+      <card level="3" id="22258" />
+      <!--  Prophet van Frogh -->
+      <card level="4" id="22223" />
+      <!-- Killer Hextongue -->
+      <item level="5" id="28200" number="1000" />
+      <!-- Undead Super Flask -->
+      <item level="6" id="28220" number="1000" />
+      <!-- Dragon Super Flask -->
+      <item level="7" id="2531" number="1" />
+      <!-- Inventory Expansion -->
+    </rewards>
+    <find_item id="3131" drop_per_energy="0.5" />
+    <find_item id="2527" drop_per_energy="0.01" />
+  </campaign>
+  <!-- Events 111, 112, 113, 114 -->
+  <campaign>
+    <id>9303</id>
+    <name>Parts VII, VIII, IX, X</name>
+    <campaign_req id="36" level="1" />
+    <battleground_id>2123</battleground_id>
+    <location_id>36</location_id>
+    <x>400</x>
+    <y>400</y>
+    <combatBG>CombatBGRedFeatherValley</combatBG>
+    <missions>
+      <mission_id>7194</mission_id>
+      <mission_id>7195</mission_id>
+      <mission_id>7196</mission_id>
+      <mission_id>7197</mission_id>
+      <mission_id>7198</mission_id>
+      <mission_id>7199</mission_id>
+      <mission_id>7200</mission_id>
+      <mission_id>7201</mission_id>
+      <mission_id>7202</mission_id>
+      <mission_id>7203</mission_id>
+      <mission_id>7204</mission_id>
+      <mission_id>7205</mission_id>
+      <mission_id>7206</mission_id>
+      <mission_id>7207</mission_id>
+      <mission_id>7208</mission_id>
+      <mission_id>7209</mission_id>
+      <mission_id>7210</mission_id>
+      <mission_id>7211</mission_id>
+      <mission_id>7212</mission_id>
+      <mission_id>7213</mission_id>
+      <mission_id>7214</mission_id>
+      <mission_id>7215</mission_id>
+      <mission_id>7216</mission_id>
+      <mission_id>7217</mission_id>
+      <mission_id>7218</mission_id>
+      <mission_id>7219</mission_id>
+      <mission_id>7220</mission_id>
+      <mission_id>7221</mission_id>
+      <mission_id>7222</mission_id>
+      <mission_id>7223</mission_id>
+      <mission_id>7224</mission_id>
+      <mission_id>7225</mission_id>
+      <mission_id>7226</mission_id>
+      <mission_id>7227</mission_id>
+      <mission_id>7228</mission_id>
+      <mission_id>7229</mission_id>
+      <mission_id>7230</mission_id>
+      <mission_id>7231</mission_id>
+      <mission_id>7232</mission_id>
+      <mission_id>7233</mission_id>
+      <mission_id>7234</mission_id>
+      <mission_id>7235</mission_id>
+      <mission_id>7236</mission_id>
+      <mission_id>7237</mission_id>
+      <mission_id>7238</mission_id>
+      <mission_id>7239</mission_id>
+      <mission_id>7240</mission_id>
+      <mission_id>7241</mission_id>
+    </missions>
+    <rewards>
+      <card level="1" id="20513" />
+      <!-- Arcane Motherlode -->
+      <card level="2" id="22068" />
+      <!-- Whitesky Wyvern -->
+      <card level="3" id="22220" />
+      <!-- Frozenbolt Chosen -->
+      <card level="4" id="22022" />
+      <!-- Snowcrush Equine -->
+      <card level="5" id="22083" />
+      <!-- Habrok, the Warhawk -->
+      <item level="6" id="28270" number="2000" />
+      <!-- Beast Super Flask -->
+      <item level="7" id="2531" number="1" />
+      <!-- Inventory Expansion -->
+    </rewards>
+    <find_item id="3131" drop_per_energy="0.5" />
+    <find_item id="2527" drop_per_energy="0.01" />
+  </campaign>
+  <!-- Events 115, 116, 117 -->
+  <campaign>
+    <id>9304</id>
+    <name>Parts XI, XII, XIII</name>
+    <campaign_req id="36" level="1" />
+    <battleground_id>2123</battleground_id>
+    <location_id>36</location_id>
+    <x>550</x>
+    <y>300</y>
+    <combatBG>CombatBGRedFeatherValley</combatBG>
+    <missions>
+      <mission_id>7242</mission_id>
+      <mission_id>7243</mission_id>
+      <mission_id>7244</mission_id>
+      <mission_id>7245</mission_id>
+      <mission_id>7246</mission_id>
+      <mission_id>7247</mission_id>
+      <mission_id>7248</mission_id>
+      <mission_id>7249</mission_id>
+      <mission_id>7250</mission_id>
+      <mission_id>7251</mission_id>
+      <mission_id>7252</mission_id>
+      <mission_id>7253</mission_id>
+      <mission_id>7254</mission_id>
+      <mission_id>7255</mission_id>
+      <mission_id>7256</mission_id>
+      <mission_id>7257</mission_id>
+      <mission_id>7258</mission_id>
+      <mission_id>7259</mission_id>
+      <mission_id>7260</mission_id>
+      <mission_id>7261</mission_id>
+      <mission_id>7262</mission_id>
+      <mission_id>7263</mission_id>
+      <mission_id>7264</mission_id>
+      <mission_id>7265</mission_id>
+      <mission_id>7266</mission_id>
+      <mission_id>7267</mission_id>
+      <mission_id>7268</mission_id>
+      <mission_id>7269</mission_id>
+      <mission_id>7270</mission_id>
+      <mission_id>7271</mission_id>
+      <mission_id>7272</mission_id>
+      <mission_id>7273</mission_id>
+      <mission_id>7274</mission_id>
+      <mission_id>7275</mission_id>
+      <mission_id>7276</mission_id>
+      <mission_id>7277</mission_id>
+    </missions>
+    <rewards>
+      <card level="1" id="20513" />
+      <!-- Arcane Motherlode -->
+      <card level="2" id="22112" />
+      <!-- Vindicator Karna -->
+      <card level="3" id="22116" />
+      <!-- Messina's Ultimatum -->
+      <card level="4" id="22233" />
+      <!-- Aikido Master -->
+      <item level="5" id="28230" number="1000" />
+      <!-- Avian Super Flask -->
+      <item level="6" id="28290" number="1000" />
+      <!-- Mecha Super Flask -->
+      <item level="7" id="2531" number="1" />
+      <!-- Inventory Expansion -->
+    </rewards>
+    <find_item id="3131" drop_per_energy="0.5" />
+    <find_item id="2527" drop_per_energy="0.01" />
+  </campaign>
+  <!-- Events 118, 119, 120 -->
+  <campaign>
+    <id>9305</id>
+    <name>Parts XIV, XV, XVI</name>
+    <campaign_req id="36" level="1" />
+    <battleground_id>2123</battleground_id>
+    <location_id>36</location_id>
+    <x>700</x>
+    <y>200</y>
+    <combatBG>CombatBGRedFeatherValley</combatBG>
+    <missions>
+      <mission_id>7278</mission_id>
+      <mission_id>7279</mission_id>
+      <mission_id>7280</mission_id>
+      <mission_id>7281</mission_id>
+      <mission_id>7282</mission_id>
+      <mission_id>7283</mission_id>
+      <mission_id>7284</mission_id>
+      <mission_id>7285</mission_id>
+      <mission_id>7286</mission_id>
+      <mission_id>7287</mission_id>
+      <mission_id>7288</mission_id>
+      <mission_id>7289</mission_id>
+      <mission_id>7290</mission_id>
+      <mission_id>7291</mission_id>
+      <mission_id>7292</mission_id>
+      <mission_id>7293</mission_id>
+      <mission_id>7294</mission_id>
+      <mission_id>7295</mission_id>
+      <mission_id>7296</mission_id>
+      <mission_id>7297</mission_id>
+      <mission_id>7298</mission_id>
+      <mission_id>7299</mission_id>
+      <mission_id>7300</mission_id>
+      <mission_id>7301</mission_id>
+      <mission_id>7302</mission_id>
+      <mission_id>7303</mission_id>
+      <mission_id>7304</mission_id>
+      <mission_id>7305</mission_id>
+      <mission_id>7306</mission_id>
+      <mission_id>7307</mission_id>
+      <mission_id>7308</mission_id>
+      <mission_id>7309</mission_id>
+      <mission_id>7310</mission_id>
+      <mission_id>7311</mission_id>
+      <mission_id>7312</mission_id>
+      <mission_id>7313</mission_id>
+    </missions>
+    <rewards>
+      <card level="1" id="20513" />
+      <!-- Arcane Motherlode -->
+      <card level="2" id="22007" />
+      <!-- Platinum Champion -->
+      <card level="3" id="22257" />
+      <!-- Pyra, Angel on Fire -->
+      <card level="4" id="22214" />
+      <!-- Killer Redcap -->
+      <item level="5" id="28190" number="1000" />
+      <!-- Angel Super Flask -->
+      <item level="6" id="28240" number="1000" />
+      <!-- Goblin Super Flask -->
+      <item level="7" id="2531" number="1" />
+      <!-- Inventory Expansion -->
+    </rewards>
+    <find_item id="3131" drop_per_energy="0.5" />
+    <find_item id="2527" drop_per_energy="0.01" />
+  </campaign>
+  <!-- Events 121, 122, 123 -->
+  <campaign>
+    <id>9306</id>
+    <name>Parts XVII, XVIII, XIX</name>
+    <campaign_req id="36" level="1" />
+    <battleground_id>2123</battleground_id>
+    <location_id>36</location_id>
+    <x>850</x>
+    <y>100</y>
+    <combatBG>CombatBGRedFeatherValley</combatBG>
+    <missions>
+      <mission_id>7314</mission_id>
+      <mission_id>7315</mission_id>
+      <mission_id>7316</mission_id>
+      <mission_id>7317</mission_id>
+      <mission_id>7318</mission_id>
+      <mission_id>7319</mission_id>
+      <mission_id>7320</mission_id>
+      <mission_id>7321</mission_id>
+      <mission_id>7322</mission_id>
+      <mission_id>7323</mission_id>
+      <mission_id>7324</mission_id>
+      <mission_id>7325</mission_id>
+      <mission_id>7326</mission_id>
+      <mission_id>7327</mission_id>
+      <mission_id>7328</mission_id>
+      <mission_id>7329</mission_id>
+      <mission_id>7330</mission_id>
+      <mission_id>7331</mission_id>
+      <mission_id>7332</mission_id>
+      <mission_id>7333</mission_id>
+      <mission_id>7334</mission_id>
+      <mission_id>7335</mission_id>
+      <mission_id>7336</mission_id>
+      <mission_id>7337</mission_id>
+      <mission_id>7338</mission_id>
+      <mission_id>7339</mission_id>
+      <mission_id>7340</mission_id>
+      <mission_id>7341</mission_id>
+      <mission_id>7342</mission_id>
+      <mission_id>7343</mission_id>
+      <mission_id>7344</mission_id>
+      <mission_id>7345</mission_id>
+      <mission_id>7346</mission_id>
+      <mission_id>7347</mission_id>
+      <mission_id>7348</mission_id>
+      <mission_id>7349</mission_id>
+    </missions>
+    <rewards>
+      <card level="1" id="20513" />
+      <!-- Arcane Motherlode -->
+      <card level="2" id="22103" />
+      <!-- Venomtouch Siren -->
+      <card level="3" id="22108" />
+      <!-- Koi Speedster -->
+      <card level="4" id="22089" />
+      <!-- Slagspirit Slayer -->
+      <item level="5" id="28250" number="1000" />
+      <!-- Seafolk Super Flask -->
+      <item level="6" id="28170" number="1000" />
+      <!-- Frog Super Flask -->
+      <item level="7" id="2531" number="1" />
+      <!-- Inventory Expansion -->
+    </rewards>
+    <find_item id="3131" drop_per_energy="0.5" />
+    <find_item id="2527" drop_per_energy="0.01" />
+  </campaign>
   <!-- ============================================ -->
   <!-- 10001+: START Post Consolidation Event Nodes -->
   <!-- ============================================ -->
@@ -14975,5 +15476,42 @@
     </rewards>
     <find_item id="3056" drop_per_energy="1" />
     <find_item id="104500" drop_per_energy="0.01" min="1" max="4" />
+  </campaign>
+  <!-- Event 149: ComDev Dragon - The Void Plane -->
+  <campaign>
+    <id>10149</id>
+    <name>Alyel Back in Time</name>
+    <event_only>1</event_only>
+    <hidden>1</hidden>
+    <icon id="energy_refill" bundle="30" />
+    <battleground_id>2124</battleground_id>
+    <location_id>9</location_id>
+    <show_level>1</show_level>
+    <show_ranking>1</show_ranking>
+    <type>2</type>
+    <x>200</x>
+    <y>160</y>
+    <combatBG>CombatBGVoid</combatBG>
+    <missions>
+      <mission_id>10149</mission_id>
+    </missions>
+    <rewards>
+      <item level="1" id="28220" number="300" />
+      <!-- Super Flask -->
+      <item level="2" id="4013" number="4" />
+      <!-- Legendary Rune Sliver -->
+      <card level="3" id="20513" />
+      <!-- Arcane Motherlode -->
+      <item level="4" id="28220" number="300" />
+      <!-- Super Flask -->
+      <item level="5" id="20" number="6" />
+      <!-- Arena Trophy -->
+      <item level="6" id="529" number="4" />
+      <!-- Massive Runecrafter Chest -->
+      <item level="7" id="104118" number="100" />
+      <!-- New Reward Champion -->
+    </rewards>
+    <find_item id="3053" drop_per_energy="1" />
+    <find_item id="104501" drop_per_energy="0.01" min="1" max="4" />
   </campaign>
 </root>

@@ -3961,6 +3961,156 @@
       <!-- 120 Shards -->
     </reward>
   </achievement>
+  <achievement>
+    <id>1227</id>
+    <type>4</type>
+    <order>45</order>
+    <name>Bounty Hunter CXXVI</name>
+    <desc>Collect 105,000 Bounties.</desc>
+    <achievement_collected_req>1226</achievement_collected_req>
+    <req>
+      <pvp_wins>105000</pvp_wins>
+    </req>
+    <reward>
+      <wb>300</wb>
+      <!-- 300 Shards -->
+    </reward>
+  </achievement>
+  <achievement>
+    <id>1228</id>
+    <type>4</type>
+    <order>45</order>
+    <name>Bounty Hunter CXXVII</name>
+    <desc>Collect 110,000 Bounties.</desc>
+    <achievement_collected_req>1227</achievement_collected_req>
+    <req>
+      <pvp_wins>110000</pvp_wins>
+    </req>
+    <reward>
+      <wb>300</wb>
+      <!-- 300 Shards -->
+    </reward>
+  </achievement>
+  <achievement>
+    <id>1229</id>
+    <type>4</type>
+    <order>45</order>
+    <name>Bounty Hunter CXXVIII</name>
+    <desc>Collect 115,000 Bounties.</desc>
+    <achievement_collected_req>1228</achievement_collected_req>
+    <req>
+      <pvp_wins>115000</pvp_wins>
+    </req>
+    <reward>
+      <wb>300</wb>
+      <!-- 300 Shards -->
+    </reward>
+  </achievement>
+  <achievement>
+    <id>1230</id>
+    <type>4</type>
+    <order>45</order>
+    <name>Bounty Hunter CXXIX</name>
+    <desc>Collect 120,000 Bounties.</desc>
+    <achievement_collected_req>1229</achievement_collected_req>
+    <req>
+      <pvp_wins>120000</pvp_wins>
+    </req>
+    <reward>
+      <wb>300</wb>
+      <!-- 300 Shards -->
+    </reward>
+  </achievement>
+  <achievement>
+    <id>1231</id>
+    <type>4</type>
+    <order>45</order>
+    <name>Bounty Hunter CXXX</name>
+    <desc>Collect 125,000 Bounties.</desc>
+    <achievement_collected_req>1230</achievement_collected_req>
+    <req>
+      <pvp_wins>125000</pvp_wins>
+    </req>
+    <reward>
+      <wb>300</wb>
+      <!-- 300 Shards -->
+    </reward>
+  </achievement>
+  <achievement>
+    <id>1232</id>
+    <type>4</type>
+    <order>45</order>
+    <name>Bounty Hunter CXXXI</name>
+    <desc>Collect 130,000 Bounties.</desc>
+    <achievement_collected_req>1231</achievement_collected_req>
+    <req>
+      <pvp_wins>130000</pvp_wins>
+    </req>
+    <reward>
+      <wb>300</wb>
+      <!-- 300 Shards -->
+    </reward>
+  </achievement>
+  <achievement>
+    <id>1233</id>
+    <type>4</type>
+    <order>45</order>
+    <name>Bounty Hunter CXXXII</name>
+    <desc>Collect 135,000 Bounties.</desc>
+    <achievement_collected_req>1232</achievement_collected_req>
+    <req>
+      <pvp_wins>135000</pvp_wins>
+    </req>
+    <reward>
+      <wb>300</wb>
+      <!-- 300 Shards -->
+    </reward>
+  </achievement>
+  <achievement>
+    <id>1234</id>
+    <type>4</type>
+    <order>45</order>
+    <name>Bounty Hunter CXXXIII</name>
+    <desc>Collect 140,000 Bounties.</desc>
+    <achievement_collected_req>1233</achievement_collected_req>
+    <req>
+      <pvp_wins>140000</pvp_wins>
+    </req>
+    <reward>
+      <wb>300</wb>
+      <!-- 300 Shards -->
+    </reward>
+  </achievement>
+  <achievement>
+    <id>1235</id>
+    <type>4</type>
+    <order>45</order>
+    <name>Bounty Hunter CXXXIV</name>
+    <desc>Collect 145,000 Bounties.</desc>
+    <achievement_collected_req>1234</achievement_collected_req>
+    <req>
+      <pvp_wins>145000</pvp_wins>
+    </req>
+    <reward>
+      <wb>300</wb>
+      <!-- 300 Shards -->
+    </reward>
+  </achievement>
+  <achievement>
+    <id>1236</id>
+    <type>4</type>
+    <order>45</order>
+    <name>Bounty Hunter CXXXV</name>
+    <desc>Collect 150,000 Bounties.</desc>
+    <achievement_collected_req>1235</achievement_collected_req>
+    <req>
+      <pvp_wins>150000</pvp_wins>
+    </req>
+    <reward>
+      <wb>300</wb>
+      <!-- 300 Shards -->
+    </reward>
+  </achievement>
   <!-- END Bounty Part 2 Quests  -->
   <!-- 1300: Runes Quests START -->
   <achievement>
@@ -6728,351 +6878,8 @@
     </reward>
   </achievement>
   <!-- Campaign Event 5 -->
-  <achievement>
-    <id>3264</id>
-    <type>2</type>
-    <order>601</order>
-    <event_only>1</event_only>
-    <name>Pharos Temple</name>
-    <desc>Complete the 'Sea Temple Defenses' campaign on Mastery Level 4.</desc>
-    <mission_req>5655</mission_req>
-    <locked_start_time>1503594000</locked_start_time>
-    <!-- Thu, 24 August 2017 17:00:00 -->
-    <req>
-      <campaign>1136</campaign>
-      <level>4</level>
-    </req>
-    <reward>
-      <item id="3059" number="50" />
-      <event_points id="7024" number="50" />
-    </reward>
-  </achievement>
-  <achievement>
-    <id>3265</id>
-    <type>2</type>
-    <order>601</order>
-    <event_only>1</event_only>
-    <name>Pharos Temple</name>
-    <desc>Complete the 'Sea Temple Defenses' campaign on Mastery Level 7.</desc>
-    <locked_start_time>1503594000</locked_start_time>
-    <!-- Thu, 24 August 2017 17:00:00 -->
-    <achievement_req>3264</achievement_req>
-    <req>
-      <campaign>1136</campaign>
-      <level>7</level>
-    </req>
-    <reward>
-      <gold>800</gold>
-    </reward>
-  </achievement>
-  <achievement>
-    <id>3266</id>
-    <type>2</type>
-    <order>601</order>
-    <event_only>1</event_only>
-    <name>Pharos Temple</name>
-    <desc>Complete the 'Beneath the Waves' campaign on Mastery Level 2.</desc>
-    <mission_req>5667</mission_req>
-    <locked_start_time>1503594000</locked_start_time>
-    <!-- Thu, 24 August 2017 17:00:00 -->
-    <req>
-      <campaign>1137</campaign>
-      <level>2</level>
-    </req>
-    <reward>
-      <gold>400</gold>
-    </reward>
-  </achievement>
-  <achievement>
-    <id>3267</id>
-    <type>2</type>
-    <order>601</order>
-    <event_only>1</event_only>
-    <name>Pharos Temple</name>
-    <desc>Complete the 'Beneath the Waves' campaign on Mastery Level 4.</desc>
-    <locked_start_time>1503594000</locked_start_time>
-    <!-- Thu, 24 August 2017 17:00:00 -->
-    <achievement_req>3266</achievement_req>
-    <req>
-      <campaign>1137</campaign>
-      <level>4</level>
-    </req>
-    <reward>
-      <gold>800</gold>
-    </reward>
-  </achievement>
-  <achievement>
-    <id>3268</id>
-    <type>2</type>
-    <order>601</order>
-    <event_only>1</event_only>
-    <name>Pharos Temple</name>
-    <desc>Complete the 'Beneath the Waves' campaign on Mastery Level 6.</desc>
-    <locked_start_time>1503594000</locked_start_time>
-    <!-- Thu, 24 August 2017 17:00:00 -->
-    <achievement_req>3267</achievement_req>
-    <req>
-      <campaign>1137</campaign>
-      <level>6</level>
-    </req>
-    <reward>
-      <gold>400</gold>
-    </reward>
-  </achievement>
-  <achievement>
-    <id>3269</id>
-    <type>2</type>
-    <order>601</order>
-    <event_only>1</event_only>
-    <name>Pharos Temple</name>
-    <desc>Complete the 'Beneath the Waves' campaign on Mastery Level 7.</desc>
-    <locked_start_time>1503594000</locked_start_time>
-    <!-- Thu, 24 August 2017 17:00:00 -->
-    <achievement_req>3268</achievement_req>
-    <req>
-      <campaign>1137</campaign>
-      <level>7</level>
-    </req>
-    <reward>
-      <gold>800</gold>
-    </reward>
-  </achievement>
-  <achievement>
-    <id>3270</id>
-    <type>2</type>
-    <order>601</order>
-    <event_only>1</event_only>
-    <name>Pharos Temple</name>
-    <desc>Complete the 'The Temple's Judgement' campaign on Mastery Level 2.</desc>
-    <mission_req>5679</mission_req>
-    <locked_start_time>1504803600</locked_start_time>
-    <!-- Thu, 7 Sept 2017 17:00:00 -->
-    <req>
-      <campaign>1138</campaign>
-      <level>2</level>
-    </req>
-    <reward>
-      <gold>400</gold>
-    </reward>
-  </achievement>
-  <achievement>
-    <id>3271</id>
-    <type>2</type>
-    <order>601</order>
-    <event_only>1</event_only>
-    <name>Pharos Temple</name>
-    <desc>Complete the 'The Temple's Judgement' campaign on Mastery Level 4.</desc>
-    <locked_start_time>1504803600</locked_start_time>
-    <!-- Thu, 7 Sept 2017 17:00:00 -->
-    <achievement_req>3270</achievement_req>
-    <req>
-      <campaign>1138</campaign>
-      <level>4</level>
-    </req>
-    <reward>
-      <gold>800</gold>
-    </reward>
-  </achievement>
-  <achievement>
-    <id>3272</id>
-    <type>2</type>
-    <order>601</order>
-    <event_only>1</event_only>
-    <name>Pharos Temple</name>
-    <desc>Complete the 'The Temple's Judgement' campaign on Mastery Level 6.</desc>
-    <locked_start_time>1504803600</locked_start_time>
-    <!-- Thu, 7 Sept 2017 17:00:00 -->
-    <achievement_req>3271</achievement_req>
-    <req>
-      <campaign>1138</campaign>
-      <level>6</level>
-    </req>
-    <reward>
-      <gold>400</gold>
-    </reward>
-  </achievement>
-  <achievement>
-    <id>3273</id>
-    <type>2</type>
-    <order>601</order>
-    <event_only>1</event_only>
-    <name>Pharos Temple</name>
-    <desc>Complete the 'The Temple's Judgement' campaign on Mastery Level 7.</desc>
-    <locked_start_time>1504803600</locked_start_time>
-    <!-- Thu, 7 Sept 2017 17:00:00 -->
-    <achievement_req>3272</achievement_req>
-    <req>
-      <campaign>1138</campaign>
-      <level>7</level>
-    </req>
-    <reward>
-      <gold>800</gold>
-    </reward>
-  </achievement>
   <!-- Pharite Snapper Recipe -->
-  <achievement>
-    <id>3274</id>
-    <type>2</type>
-    <order>601</order>
-    <event_only>1</event_only>
-    <name>Pharos Temple</name>
-    <desc>Complete the 'Fire and Water' campaign on Mastery Level 1.</desc>
-    <mission_req>5680</mission_req>
-    <locked_start_time>1504803600</locked_start_time>
-    <!-- Thu, 7 Sept 2017 17:00:00 -->
-    <req>
-      <campaign>1139</campaign>
-      <level>1</level>
-    </req>
-    <reward>
-      <item id="8004" number="1" />
-    </reward>
-  </achievement>
   <!-- Campaign 5 weeks 5-8 -->
-  <achievement>
-    <id>3275</id>
-    <type>2</type>
-    <order>601</order>
-    <event_only>1</event_only>
-    <name>Pharos Temple</name>
-    <desc>Complete the 'Newfound Alliance' campaign on Mastery Level 2.</desc>
-    <mission_req>5700</mission_req>
-    <locked_start_time>1506013200</locked_start_time>
-    <!-- Thu, 21 Sept 2017 17:00:00 -->
-    <req>
-      <campaign>1140</campaign>
-      <level>2</level>
-    </req>
-    <reward>
-      <gold>400</gold>
-    </reward>
-  </achievement>
-  <achievement>
-    <id>3276</id>
-    <type>2</type>
-    <order>601</order>
-    <event_only>1</event_only>
-    <name>Pharos Temple</name>
-    <desc>Complete the 'Newfound Alliance' campaign on Mastery Level 4.</desc>
-    <locked_start_time>1506013200</locked_start_time>
-    <!-- Thu, 21 Sept 2017 17:00:00 -->
-    <achievement_req>3275</achievement_req>
-    <req>
-      <campaign>1140</campaign>
-      <level>4</level>
-    </req>
-    <reward>
-      <gold>800</gold>
-    </reward>
-  </achievement>
-  <achievement>
-    <id>3277</id>
-    <type>2</type>
-    <order>601</order>
-    <event_only>1</event_only>
-    <name>Pharos Temple</name>
-    <desc>Complete the 'Newfound Alliance' campaign on Mastery Level 6.</desc>
-    <locked_start_time>1506013200</locked_start_time>
-    <!-- Thu, 21 Sept 2017 17:00:00 -->
-    <achievement_req>3276</achievement_req>
-    <req>
-      <campaign>1140</campaign>
-      <level>6</level>
-    </req>
-    <reward>
-      <gold>400</gold>
-    </reward>
-  </achievement>
-  <achievement>
-    <id>3278</id>
-    <type>2</type>
-    <order>601</order>
-    <event_only>1</event_only>
-    <name>Pharos Temple</name>
-    <desc>Complete the 'Newfound Alliance' campaign on Mastery Level 7.</desc>
-    <locked_start_time>1506013200</locked_start_time>
-    <!-- Thu, 21 Sept 2017 17:00:00 -->
-    <achievement_req>3277</achievement_req>
-    <req>
-      <campaign>1140</campaign>
-      <level>7</level>
-    </req>
-    <reward>
-      <gold>800</gold>
-    </reward>
-  </achievement>
-  <achievement>
-    <id>3279</id>
-    <type>2</type>
-    <order>601</order>
-    <event_only>1</event_only>
-    <name>Pharos Temple</name>
-    <desc>Complete the 'Warmongers' campaign on Mastery Level 2.</desc>
-    <mission_req>5712</mission_req>
-    <locked_start_time>1507222800</locked_start_time>
-    <!-- Thu, 5 Oct 2017 17:00:00 -->
-    <req>
-      <campaign>1141</campaign>
-      <level>2</level>
-    </req>
-    <reward>
-      <gold>400</gold>
-    </reward>
-  </achievement>
-  <achievement>
-    <id>3280</id>
-    <type>2</type>
-    <order>601</order>
-    <event_only>1</event_only>
-    <name>Pharos Temple</name>
-    <desc>Complete the 'Warmongers' campaign on Mastery Level 4.</desc>
-    <locked_start_time>1507222800</locked_start_time>
-    <!-- Thu, 5 Oct 2017 17:00:00 -->
-    <achievement_req>3279</achievement_req>
-    <req>
-      <campaign>1141</campaign>
-      <level>4</level>
-    </req>
-    <reward>
-      <gold>800</gold>
-    </reward>
-  </achievement>
-  <achievement>
-    <id>3281</id>
-    <type>2</type>
-    <order>601</order>
-    <event_only>1</event_only>
-    <name>Pharos Temple</name>
-    <desc>Complete the 'Warmongers' campaign on Mastery Level 6.</desc>
-    <locked_start_time>1507222800</locked_start_time>
-    <!-- Thu, 5 Oct 2017 17:00:00 -->
-    <achievement_req>3280</achievement_req>
-    <req>
-      <campaign>1141</campaign>
-      <level>6</level>
-    </req>
-    <reward>
-      <gold>400</gold>
-    </reward>
-  </achievement>
-  <achievement>
-    <id>3282</id>
-    <type>2</type>
-    <order>601</order>
-    <event_only>1</event_only>
-    <name>Pharos Temple</name>
-    <desc>Complete the 'Warmongers' campaign on Mastery Level 7.</desc>
-    <locked_start_time>1507222800</locked_start_time>
-    <!-- Thu, 5 Oct 2017 17:00:00 -->
-    <achievement_req>3281</achievement_req>
-    <req>
-      <campaign>1141</campaign>
-      <level>7</level>
-    </req>
-    <reward>
-      <gold>800</gold>
-    </reward>
-  </achievement>
   <!-- Campaign Event 6 -->
   <!-- Halloween Mecha -->
   <!-- Vali Recipe -->
@@ -7323,154 +7130,7 @@
   <!-- Wizard Event 80 - Undead - Node 2 -->
   <!-- Wizard Event 80 - Undead END -->
   <!-- Wizard Event 81 - Seafolk - Node 1 -->
-  <achievement>
-    <id>3715</id>
-    <type>2</type>
-    <order>602</order>
-    <event_only>1</event_only>
-    <name>Pharos Temple</name>
-    <desc>Complete the 'Bureaucra-Sea' campaign on Mastery Level 1.</desc>
-    <icon>node_gem_yellow</icon>
-    <icon_bundle>15</icon_bundle>
-    <mission_req>6695</mission_req>
-    <locked_start_time>1631811600</locked_start_time>
-    <!-- Thursday, 16 September 2021 17:00:00 -->
-    <req>
-      <campaign>1296</campaign>
-      <level>1</level>
-    </req>
-    <reward>
-      <item id="3059" number="50" />
-      <!-- Expediton Item -->
-      <event_points id="7077" number="50" />
-      <!-- Expediton ID -->
-    </reward>
-  </achievement>
-  <achievement>
-    <id>3716</id>
-    <type>2</type>
-    <order>602</order>
-    <event_only>1</event_only>
-    <name>Pharos Temple</name>
-    <desc>Complete the 'Bureaucra-Sea' campaign on Mastery Level 2.</desc>
-    <icon>node_gem_yellow</icon>
-    <icon_bundle>15</icon_bundle>
-    <locked_start_time>1631811600</locked_start_time>
-    <!-- Thursday, 16 September 2021 17:00:00 -->
-    <achievement_req>3715</achievement_req>
-    <req>
-      <campaign>1296</campaign>
-      <level>2</level>
-    </req>
-    <reward>
-      <gold>3000</gold>
-    </reward>
-  </achievement>
-  <achievement>
-    <id>3717</id>
-    <type>2</type>
-    <order>602</order>
-    <event_only>1</event_only>
-    <name>Pharos Temple</name>
-    <desc>Complete the 'Bureaucra-Sea' campaign on Mastery Level 4.</desc>
-    <icon>node_gem_yellow</icon>
-    <icon_bundle>15</icon_bundle>
-    <locked_start_time>1631811600</locked_start_time>
-    <!-- Thursday, 16 September 2021 17:00:00 -->
-    <achievement_req>3716</achievement_req>
-    <req>
-      <campaign>1296</campaign>
-      <level>4</level>
-    </req>
-    <reward>
-      <sp>60</sp>
-      <!-- Dust  -->
-    </reward>
-  </achievement>
-  <achievement>
-    <id>3718</id>
-    <type>2</type>
-    <order>602</order>
-    <event_only>1</event_only>
-    <name>Pharos Temple</name>
-    <desc>Complete the 'Bureaucra-Sea' campaign on Mastery Level 6.</desc>
-    <icon>node_gem_yellow</icon>
-    <icon_bundle>15</icon_bundle>
-    <locked_start_time>1631811600</locked_start_time>
-    <!-- Thursday, 16 September 2021 17:00:00 -->
-    <achievement_req>3717</achievement_req>
-    <req>
-      <campaign>1296</campaign>
-      <level>6</level>
-    </req>
-    <reward>
-      <sp>60</sp>
-      <!-- Dust  -->
-    </reward>
-  </achievement>
   <!-- Wizard Event 81 - Seafolk - Node 2 -->
-  <achievement>
-    <id>3719</id>
-    <type>2</type>
-    <order>602</order>
-    <event_only>1</event_only>
-    <name>Pharos Temple</name>
-    <desc>Complete the 'Ranger of the Cute' campaign on Mastery Level 2.</desc>
-    <icon>node_gem_yellow</icon>
-    <icon_bundle>15</icon_bundle>
-    <mission_req>6701</mission_req>
-    <locked_start_time>1633021200</locked_start_time>
-    <!-- Thursday, 30 September 2021 17:00:00 -->
-    <req>
-      <campaign>1297</campaign>
-      <level>2</level>
-    </req>
-    <reward>
-      <gold>3000</gold>
-    </reward>
-  </achievement>
-  <achievement>
-    <id>3720</id>
-    <type>2</type>
-    <order>602</order>
-    <event_only>1</event_only>
-    <name>Pharos Temple</name>
-    <desc>Complete the 'Ranger of the Cute' campaign on Mastery Level 4.</desc>
-    <icon>node_gem_yellow</icon>
-    <icon_bundle>15</icon_bundle>
-    <locked_start_time>1633021200</locked_start_time>
-    <!-- Thursday, 30 September 2021 17:00:00 -->
-    <achievement_req>3719</achievement_req>
-    <req>
-      <campaign>1297</campaign>
-      <level>4</level>
-    </req>
-    <reward>
-      <sp>60</sp>
-      <!-- Dust  -->
-    </reward>
-  </achievement>
-  <achievement>
-    <id>3721</id>
-    <type>2</type>
-    <order>602</order>
-    <event_only>1</event_only>
-    <name>Pharos Temple</name>
-    <desc>Complete the 'Ranger of the Cute' campaign on Mastery Level 6.</desc>
-    <icon>node_gem_yellow</icon>
-    <icon_bundle>15</icon_bundle>
-    <locked_start_time>1633021200</locked_start_time>
-    <!-- Thursday, 30 September 2021 17:00:00 -->
-    <achievement_req>3720</achievement_req>
-    <req>
-      <campaign>1297</campaign>
-      <level>6</level>
-    </req>
-    <reward>
-      <sp>60</sp>
-      <!-- Dust  -->
-    </reward>
-  </achievement>
   <!-- 6th Anniversary -->
   <!-- Wizard Event 82 - Angel - Node 1 -->
   <!-- Wizard Event 83 - Mecha - Node 1 -->
@@ -8268,169 +7928,7 @@
   <!-- Spellstone 8th Anniversary -->
   <!-- Event 108: ComDev Seafolk - Pharos Temple -->
   <!-- E108 Node 1: Tides of Void -->
-  <achievement>
-    <id>3922</id>
-    <type>2</type>
-    <order>603</order>
-    <event_only>1</event_only>
-    <name>Pharos Temple</name>
-    <desc>Complete the Tides of Void campaign on Mastery Level 1.</desc>
-    <icon>machine_parts_200</icon>
-    <icon_bundle>17</icon_bundle>
-    <mission_req>7158</mission_req>
-    <locked_start_time>1697130000</locked_start_time>
-    <req>
-      <campaign>1357</campaign>
-      <level>1</level>
-    </req>
-    <reward>
-      <item id="3059" number="100" />
-      <event_points id="7104" number="100" />
-      <!-- Expedition Items -->
-    </reward>
-  </achievement>
-  <achievement>
-    <id>3923</id>
-    <type>2</type>
-    <order>603</order>
-    <event_only>1</event_only>
-    <name>Pharos Temple</name>
-    <desc>Complete the Tides of Void campaign on Mastery Level 2.</desc>
-    <icon>machine_parts_200</icon>
-    <icon_bundle>17</icon_bundle>
-    <achievement_req>3922</achievement_req>
-    <locked_start_time>1697130000</locked_start_time>
-    <req>
-      <campaign>1357</campaign>
-      <level>2</level>
-    </req>
-    <reward>
-      <gold>3000</gold>
-      <!-- Gold -->
-    </reward>
-  </achievement>
-  <achievement>
-    <id>3924</id>
-    <type>2</type>
-    <order>603</order>
-    <event_only>1</event_only>
-    <name>Pharos Temple</name>
-    <desc>Complete the Tides of Void campaign on Mastery Level 4.</desc>
-    <icon>machine_parts_200</icon>
-    <icon_bundle>17</icon_bundle>
-    <achievement_req>3923</achievement_req>
-    <locked_start_time>1697130000</locked_start_time>
-    <req>
-      <campaign>1357</campaign>
-      <level>4</level>
-    </req>
-    <reward>
-      <sp>250</sp>
-      <!-- Dust -->
-    </reward>
-  </achievement>
-  <achievement>
-    <id>3925</id>
-    <type>2</type>
-    <order>603</order>
-    <event_only>1</event_only>
-    <name>Pharos Temple</name>
-    <desc>Complete the Tides of Void campaign on Mastery Level 6.</desc>
-    <icon>machine_parts_200</icon>
-    <icon_bundle>17</icon_bundle>
-    <achievement_req>3924</achievement_req>
-    <locked_start_time>1697130000</locked_start_time>
-    <req>
-      <campaign>1357</campaign>
-      <level>6</level>
-    </req>
-    <reward>
-      <wb>60</wb>
-      <!-- Shards -->
-    </reward>
-  </achievement>
   <!-- E108 Node 2: Starving Off the Maelstrom -->
-  <achievement>
-    <id>3926</id>
-    <type>2</type>
-    <order>603</order>
-    <event_only>1</event_only>
-    <name>Pharos Temple</name>
-    <desc>Complete the Starving Off the Maelstrom campaign on Mastery Level 1.</desc>
-    <icon>machine_parts_200</icon>
-    <icon_bundle>17</icon_bundle>
-    <mission_req>7164</mission_req>
-    <locked_start_time>1698339600</locked_start_time>
-    <req>
-      <campaign>1358</campaign>
-      <level>1</level>
-    </req>
-    <reward>
-      <item id="3059" number="100" />
-      <event_points id="7104" number="100" />
-      <!-- Expedition Items -->
-    </reward>
-  </achievement>
-  <achievement>
-    <id>3927</id>
-    <type>2</type>
-    <order>603</order>
-    <event_only>1</event_only>
-    <name>Pharos Temple</name>
-    <desc>Complete the Starving Off the Maelstrom campaign on Mastery Level 2.</desc>
-    <icon>machine_parts_200</icon>
-    <icon_bundle>17</icon_bundle>
-    <achievement_req>3926</achievement_req>
-    <locked_start_time>1698339600</locked_start_time>
-    <req>
-      <campaign>1358</campaign>
-      <level>2</level>
-    </req>
-    <reward>
-      <gold>3000</gold>
-      <!-- Gold -->
-    </reward>
-  </achievement>
-  <achievement>
-    <id>3928</id>
-    <type>2</type>
-    <order>603</order>
-    <event_only>1</event_only>
-    <name>Pharos Temple</name>
-    <desc>Complete the Starving Off the Maelstrom campaign on Mastery Level 4.</desc>
-    <icon>machine_parts_200</icon>
-    <icon_bundle>17</icon_bundle>
-    <achievement_req>3927</achievement_req>
-    <locked_start_time>1698339600</locked_start_time>
-    <req>
-      <campaign>1358</campaign>
-      <level>4</level>
-    </req>
-    <reward>
-      <sp>250</sp>
-      <!-- Dust -->
-    </reward>
-  </achievement>
-  <achievement>
-    <id>3929</id>
-    <type>2</type>
-    <order>603</order>
-    <event_only>1</event_only>
-    <name>Pharos Temple</name>
-    <desc>Complete the Starving Off the Maelstrom campaign on Mastery Level 6.</desc>
-    <icon>machine_parts_200</icon>
-    <icon_bundle>17</icon_bundle>
-    <achievement_req>3928</achievement_req>
-    <locked_start_time>1698339600</locked_start_time>
-    <req>
-      <campaign>1358</campaign>
-      <level>6</level>
-    </req>
-    <reward>
-      <wb>60</wb>
-      <!-- Shards -->
-    </reward>
-  </achievement>
   <!-- Halloween Special Event 2023 -->
   <!-- Event 109: ComDev Angel - Skyhaven Assault -->
   <!-- E109 Node 1: Nether Legions -->
@@ -8541,29 +8039,6 @@
     </reward>
   </achievement>
   <achievement>
-    <!-- Pharos Temple -->
-    <id>4005</id>
-    <type>2</type>
-    <order>635</order>
-    <event_only>1</event_only>
-    <name>Vanquisher of Pharos Temple</name>
-    <desc>Complete Mastery Level 7 on all basic campaigns and the boss in Pharos Temple.</desc>
-    <icon>mapNavGlobe</icon>
-    <mission_req>5683</mission_req>
-    <req>
-      <campaign>1136</campaign>
-      <campaign>1137</campaign>
-      <campaign>1138</campaign>
-      <campaign>1139</campaign>
-      <campaign>1140</campaign>
-      <campaign>1141</campaign>
-      <level>7</level>
-    </req>
-    <reward>
-      <item id="2531" number="1" />
-    </reward>
-  </achievement>
-  <achievement>
     <!-- Beetleton Bunker Revisited -->
     <id>4031</id>
     <type>2</type>
@@ -8583,32 +8058,6 @@
       <campaign>1135</campaign>
       <campaign>1288</campaign>
       <campaign>1289</campaign>
-      <level>7</level>
-    </req>
-    <reward>
-      <item id="2531" number="1" />
-    </reward>
-  </achievement>
-  <achievement>
-    <!-- Pharos Temple Revisited -->
-    <id>4035</id>
-    <type>2</type>
-    <order>659</order>
-    <event_only>1</event_only>
-    <name>Champion of Pharos Temple</name>
-    <desc>Complete Mastery Level 7 on all gold campaigns in Pharos Temple.</desc>
-    <icon>mapNavGlobe</icon>
-    <mission_req>6690</mission_req>
-    <achievement_req>4005</achievement_req>
-    <req>
-      <campaign>1136</campaign>
-      <campaign>1137</campaign>
-      <campaign>1138</campaign>
-      <campaign>1139</campaign>
-      <campaign>1140</campaign>
-      <campaign>1141</campaign>
-      <campaign>1296</campaign>
-      <campaign>1297</campaign>
       <level>7</level>
     </req>
     <reward>
@@ -8755,26 +8204,6 @@
   <!-- Event 106: ComDev Goblin - Return to Karthos -->
   <!-- Event 107: ComDev Elementals - Conflux Convergence -->
   <!-- Event 108: ComDev Seafolk - Pharos Temple -->
-  <achievement>
-    <id>4062</id>
-    <type>2</type>
-    <order>661</order>
-    <event_only>1</event_only>
-    <name>Commander of Pharos Temple</name>
-    <desc>Complete Mastery Level 7 on all blue campaigns in Pharos Temple.</desc>
-    <icon>mapNavGlobe</icon>
-    <mission_req>7169</mission_req>
-    <locked_start_time>1698339600</locked_start_time>
-    <req>
-      <campaign>1357</campaign>
-      <campaign>1358</campaign>
-      <level>7</level>
-    </req>
-    <reward>
-      <item id="2531" number="1" />
-      <!-- Inventory Expansion -->
-    </reward>
-  </achievement>
   <!-- Event 109: ComDev Angel - Skyhaven Assault -->
   <!-- Event 110: ComDev Frog - Golden Crown Village -->
   <!-- Event 111: ComDev Dragon - Return to Tarragon Peak -->
@@ -8825,65 +8254,8 @@
   <!-- Event 143: ComDev Seafolk - Goblin Rise Stronghold -->
   <!-- Event 144: ComDev Undead - Skyhaven -->
   <!-- Event 145: ComDev Angel - The Celestial Vault -->
-  <achievement>
-    <id>10145</id>
-    <type>2</type>
-    <order>604</order>
-    <event_only>1</event_only>
-    <name>The Celestial Vault</name>
-    <desc>Complete the Alyel Back in Time campaign on Mastery Level 7.</desc>
-    <icon>energy_refill</icon>
-    <icon_bundle>30</icon_bundle>
-    <mission_req>10145</mission_req>
-    <req>
-      <campaign>10145</campaign>
-      <level>7</level>
-    </req>
-    <reward>
-      <wb>120</wb>
-      <!-- Shards -->
-    </reward>
-  </achievement>
   <!-- Event 146: ComDev Mecha - Fireshard Mine -->
-  <achievement>
-    <id>10146</id>
-    <type>2</type>
-    <order>604</order>
-    <event_only>1</event_only>
-    <name>Fireshard Mine</name>
-    <desc>Complete the Alyel Back in Time campaign on Mastery Level 7.</desc>
-    <icon>energy_refill</icon>
-    <icon_bundle>30</icon_bundle>
-    <mission_req>10146</mission_req>
-    <req>
-      <campaign>10146</campaign>
-      <level>7</level>
-    </req>
-    <reward>
-      <wb>120</wb>
-      <!-- Shards -->
-    </reward>
-  </achievement>
   <!-- Event 147: ComDev Frog - Pharos Temple -->
-  <achievement>
-    <id>10147</id>
-    <type>2</type>
-    <order>604</order>
-    <event_only>1</event_only>
-    <name>Pharos Temple</name>
-    <desc>Complete the Alyel Back in Time campaign on Mastery Level 7.</desc>
-    <icon>energy_refill</icon>
-    <icon_bundle>30</icon_bundle>
-    <mission_req>10147</mission_req>
-    <req>
-      <campaign>10147</campaign>
-      <level>7</level>
-    </req>
-    <reward>
-      <wb>120</wb>
-      <!-- Shards -->
-    </reward>
-  </achievement>
   <!-- Event 148: ComDev Goblin - Beetleton Bunker -->
   <achievement>
     <id>10148</id>
@@ -8897,6 +8269,26 @@
     <mission_req>10148</mission_req>
     <req>
       <campaign>10148</campaign>
+      <level>7</level>
+    </req>
+    <reward>
+      <wb>120</wb>
+      <!-- Shards -->
+    </reward>
+  </achievement>
+  <!-- Event 149: ComDev Dragon - The Void Plane -->
+  <achievement>
+    <id>10149</id>
+    <type>2</type>
+    <order>604</order>
+    <event_only>1</event_only>
+    <name>The Void Plane</name>
+    <desc>Complete the Alyel Back in Time campaign on Mastery Level 7.</desc>
+    <icon>energy_refill</icon>
+    <icon_bundle>30</icon_bundle>
+    <mission_req>10149</mission_req>
+    <req>
+      <campaign>10149</campaign>
       <level>7</level>
     </req>
     <reward>

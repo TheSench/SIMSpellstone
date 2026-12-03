@@ -985,6 +985,8 @@
       <item id="104108" quantity="500" weight="1" />
       <item id="104109" quantity="500" weight="1" />
       <item id="104110" quantity="500" weight="1" />
+      <item id="104111" quantity="500" weight="1" />
+      <item id="104112" quantity="500" weight="1" />
     </item_pack>
   </store_item>
   <store_item>
@@ -1139,7 +1141,7 @@
     <hidden>1</hidden>
     <event_only>1</event_only>
     <priority>1250</priority>
-    <desc>Happy Halloween! Have an (almost) free gift from us!</desc>
+    <desc>Merry Christmas! Have an (almost) free gift from us!</desc>
     <icon>package_60</icon>
     <icon_bundle>17</icon_bundle>
     <sc_cost>1</sc_cost>
@@ -1757,6 +1759,8 @@
       <item id="104108" />
       <item id="104109" />
       <item id="104110" />
+      <item id="104111" />
+      <item id="104112" />
     </costed_items>
   </store_item>
   <store_item>
@@ -1982,6 +1986,8 @@
       <item id="104108" number="50" purchase1="25" scalar="5" />
       <item id="104109" number="50" purchase1="25" scalar="5" />
       <item id="104110" number="50" purchase1="25" scalar="5" />
+      <item id="104111" number="50" purchase1="25" scalar="5" />
+      <item id="104112" number="50" purchase1="25" scalar="5" />
     </costed_items>
   </store_item>
   <store_item>
